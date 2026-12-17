@@ -53,10 +53,10 @@ POST와 PATCH는 zod로 검증하고, 실패하면 400과 한국어 메시지를
 
 | 테이블 | 컬럼 |
 |---|---|
-| `subjects` | `id`, `name` |
+| `subjects` | `id`, `name`, `created_at` |
 | `notes` | `id`, `subject_id`, `title`, `question`, `my_answer`, `correct_answer`, `explanation`, `reviewed`, `created_at`, `updated_at` |
 
-`notes.subject_id`는 `subjects.id`를 참조한다. 한 단원에 오답이 여러 개 있는 1:N 관계이다. `my_answer`와 `explanation`은 비워 둘 수 있고, `reviewed`의 기본값은 false이다.
+`notes.subject_id`는 `subjects.id`를 참조한다. 한 단원에 오답이 여러 개 있는 1:N 관계이고, 단원을 지우면 그 단원의 오답도 함께 지워진다(`on delete cascade`). 단원 이름은 중복할 수 없고, 오답 제목은 DB에서도 1~100자로 제한한다. `my_answer`와 `explanation`은 비워 둘 수 있고, `reviewed`의 기본값은 false이다.
 
 두 테이블 모두 RLS를 켰고 정책은 만들지 않았다. 그래서 anon, authenticated 역할은 접근할 수 없다. 서버가 secret key로 접속하면 `service_role` 역할이 되는데, 이 역할은 RLS를 우회하지만 테이블 권한(GRANT)은 따로 있어야 한다. 그래서 `service_role`에 스키마 사용, 두 테이블의 모든 권한, 시퀀스 사용 권한을 부여했다. GRANT가 없으면 `permission denied for table` 오류가 난다.
 
