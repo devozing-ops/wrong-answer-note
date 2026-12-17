@@ -33,7 +33,7 @@
 
 ## DB 스키마
 
-- subjects(id, name)
+- subjects(id, name, created_at)
 - notes(id, subject_id → subjects.id, title, question, my_answer, correct_answer, explanation, reviewed, created_at, updated_at)
 - 두 테이블 모두 RLS 가 켜져 있고 정책은 없다. secret key 를 쓰는 서버만 접근할 수 있다
 

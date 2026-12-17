@@ -1,6 +1,6 @@
-- 2026. 12. 17. 오후 5:28:38 | Write | ..\..\Users\zkwmr\AppData\Local\Temp\claude\s\884510433620\scratchpad\t.mjs
-- 2026. 12. 17. 오후 5:31:02 | Edit | ..\..\Users\zkwmr\AppData\Local\Temp\claude\s\884510433620\scratchpad\t.mjs
-- 2026. 12. 17. 오후 5:46:12 | Write | ..\..\Users\zkwmr\AppData\Local\Temp\claude\s\884510433620\scratchpad\e2e\e2e.mjs
+- 2026. 12. 17. 오후 5:28:38 | Write | (저장소 밖 파일)
+- 2026. 12. 17. 오후 5:31:02 | Edit | (저장소 밖 파일)
+- 2026. 12. 17. 오후 5:46:12 | Write | (저장소 밖 파일)
 - 2026. 12. 17. 오후 5:48:57 | Edit | components\NewNote.tsx
 - 2026. 12. 17. 오후 5:48:58 | Edit | components\NewNote.tsx
 - 2026. 12. 17. 오후 5:48:58 | Edit | components\NewNote.tsx
@@ -8,9 +8,9 @@
 - 2026. 12. 17. 오후 5:48:58 | Edit | components\NoteDetail.tsx
 - 2026. 12. 17. 오후 6:00:00 | Edit | lib\validation.ts
 - 2026. 12. 17. 오후 6:00:00 | Edit | lib\validation.ts
-- 2026. 12. 17. 오후 6:00:29 | Write | ..\..\Users\zkwmr\AppData\Local\Temp\claude\s\884510433620\scratchpad\t2.mjs
-- 2026. 12. 17. 오후 6:04:05 | Write | ..\..\Users\zkwmr\.claude\projects\C--develop-wrong-answer-note\memory\always-commit-edit-log.md
-- 2026. 12. 17. 오후 6:04:05 | Write | ..\..\Users\zkwmr\.claude\projects\C--develop-wrong-answer-note\memory\MEMORY.md
+- 2026. 12. 17. 오후 6:00:29 | Write | (저장소 밖 파일)
+- 2026. 12. 17. 오후 6:04:05 | Write | (저장소 밖 파일)
+- 2026. 12. 17. 오후 6:04:05 | Write | (저장소 밖 파일)
 - 2026. 12. 17. 오후 6:05:56 | Write | supabase\schema.sql
 - 2026. 12. 17. 오후 6:05:56 | Write | README.md
 - 2026. 12. 17. 오후 6:05:56 | Edit | CLAUDE.md
@@ -21,3 +21,5 @@
 - 2026. 12. 17. 오후 6:13:21 | Edit | docs\AI_LOG.md
 - 2026. 12. 17. 오후 6:13:38 | Edit | README.md
 - 2026. 12. 17. 오후 6:13:39 | Edit | README.md
+- 2026. 12. 17. 오후 6:16:44 | Edit | CLAUDE.md
+- 2026. 12. 17. 오후 6:16:44 | Edit | .claude\hooks\log-edit.cjs
