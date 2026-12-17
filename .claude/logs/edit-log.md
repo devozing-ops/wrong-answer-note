@@ -9,3 +9,10 @@
 - 2026. 12. 17. 오후 6:00:00 | Edit | lib\validation.ts
 - 2026. 12. 17. 오후 6:00:00 | Edit | lib\validation.ts
 - 2026. 12. 17. 오후 6:00:29 | Write | ..\..\Users\zkwmr\AppData\Local\Temp\claude\s\884510433620\scratchpad\t2.mjs
+- 2026. 12. 17. 오후 6:04:05 | Write | ..\..\Users\zkwmr\.claude\projects\C--develop-wrong-answer-note\memory\always-commit-edit-log.md
+- 2026. 12. 17. 오후 6:04:05 | Write | ..\..\Users\zkwmr\.claude\projects\C--develop-wrong-answer-note\memory\MEMORY.md
+- 2026. 12. 17. 오후 6:05:56 | Write | supabase\schema.sql
+- 2026. 12. 17. 오후 6:05:56 | Write | README.md
+- 2026. 12. 17. 오후 6:05:56 | Edit | CLAUDE.md
+- 2026. 12. 17. 오후 6:08:05 | Write | docs\AI_LOG.md
+- 2026. 12. 17. 오후 6:08:35 | Edit | docs\AI_LOG.md
