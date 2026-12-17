@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { supabase } from '@/lib/supabase-server';
+import { getSupabase } from '@/lib/supabase-server';
 import { noteCreateSchema, firstErrorMessage } from '@/lib/validation';
-import { jsonError, serverError, NOTE_SELECT } from '@/lib/api';
+import { jsonError, serverError, parseId, NOTE_SELECT } from '@/lib/api';
 
 export async function GET(req: NextRequest) {
   try {
@@ -9,11 +9,11 @@ export async function GET(req: NextRequest) {
     const subject = params.get('subject');
     const reviewed = params.get('reviewed');
 
-    let query = supabase.from('notes').select(NOTE_SELECT).order('created_at', { ascending: false });
+    let query = getSupabase().from('notes').select(NOTE_SELECT).order('created_at', { ascending: false });
 
     if (subject !== null) {
-      const id = Number(subject);
-      if (!Number.isInteger(id) || id <= 0) return jsonError('단원 번호가 올바르지 않습니다.', 400);
+      const id = parseId(subject);
+      if (id === null) return jsonError('단원 번호가 올바르지 않습니다.', 400);
       query = query.eq('subject_id', id);
     }
     if (reviewed !== null) {
@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
     const parsed = noteCreateSchema.safeParse(body);
     if (!parsed.success) return jsonError(firstErrorMessage(parsed.error), 400);
 
-    const { data, error } = await supabase.from('notes').insert(parsed.data).select(NOTE_SELECT).single();
+    const { data, error } = await getSupabase().from('notes').insert(parsed.data).select(NOTE_SELECT).single();
     if (error) {
       if (error.code === '23503') return jsonError('존재하지 않는 단원입니다.', 400);
       return serverError(error);

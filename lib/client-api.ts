@@ -19,10 +19,11 @@ export async function apiFetch<T>(url: string, init?: RequestInit): Promise<T> {
   }
 
   let body: unknown = null;
+  let isJson = true;
   try {
     body = await res.json();
   } catch {
-    // 본문이 비어 있거나 JSON 이 아님
+    isJson = false; // 본문이 비어 있거나 JSON 이 아님
   }
 
   if (!res.ok) {
@@ -31,6 +32,9 @@ export async function apiFetch<T>(url: string, init?: RequestInit): Promise<T> {
         ? body.error
         : '요청을 처리하지 못했습니다. 잠시 후 다시 시도해 주세요.';
     throw new Error(message);
+  }
+  if (!isJson) {
+    throw new Error('서버 응답을 해석하지 못했습니다. 잠시 후 다시 시도해 주세요.');
   }
   return body as T;
 }

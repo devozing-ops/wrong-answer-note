@@ -149,6 +149,7 @@ export default function NoteForm({ initial, submitLabel, onSubmit, onCancel }: P
         <textarea
           id={fid('my_answer')}
           rows={3}
+          maxLength={2000}
           value={myAnswer}
           onChange={(e) => setMyAnswer(e.target.value)}
           disabled={saving}
@@ -160,6 +161,7 @@ export default function NoteForm({ initial, submitLabel, onSubmit, onCancel }: P
         <textarea
           id={fid('correct_answer')}
           rows={3}
+          maxLength={2000}
           value={correctAnswer}
           onChange={(e) => setCorrectAnswer(e.target.value)}
           disabled={saving}
@@ -172,6 +174,7 @@ export default function NoteForm({ initial, submitLabel, onSubmit, onCancel }: P
         <textarea
           id={fid('explanation')}
           rows={4}
+          maxLength={2000}
           value={explanation}
           onChange={(e) => setExplanation(e.target.value)}
           disabled={saving}
